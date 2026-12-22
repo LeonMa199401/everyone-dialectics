@@ -7,6 +7,7 @@
 一本开源的通俗读物：把马恩列毛的原话、历史里长出来的模型、社会学里的概念，一点一点拆开，写成你能自己算一遍的话。
 
 - GitHub：https://github.com/LeonMa199401/everyone-dialectics
+- Gitee（镜像）：https://gitee.com/leonma19940126/everyone-dialectics
 - 进度：**B 线「一个模型」** 已排好 816 篇目录、上线第 1 篇样章；A 线、C 线正在规划
 
 ---
