@@ -1,0 +1,26 @@
+name: 纠错
+description: 引文、数据、出处对不上
+title: "[纠错] "
+labels: ["纠错"]
+body:
+  - type: input
+    id: which
+    attributes:
+      label: 哪一篇
+      placeholder: 例：B 线 1-01 分配器
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 哪里不对
+      description: 把原文和你的依据都贴出来
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 你的依据
+      description: 出处、链接、页码；没有就不写
+    validations:
+      required: false

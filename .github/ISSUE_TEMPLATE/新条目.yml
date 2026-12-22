@@ -1,0 +1,44 @@
+name: 新条目
+description: 推荐一个模型、一句经典或一个概念
+title: "[新条目] "
+labels: ["新条目"]
+body:
+  - type: dropdown
+    id: line
+    attributes:
+      label: 哪条线
+      options:
+        - 一个模型（B 线）
+        - 拆解马恩列毛经典（A 线）
+        - 一个词（C 线）
+    validations:
+      required: true
+  - type: input
+    id: one
+    attributes:
+      label: 一句话说清它
+      description: 不超过 25 个字，能被读者背下来
+      placeholder: 例：谁握着闸门，谁决定钱流去哪
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 它出自哪里
+      description: 书、篇名、版本、页码；查不到就写“待核”
+    validations:
+      required: true
+  - type: textarea
+    id: case
+    attributes:
+      label: 一个实案例
+      description: 一个查得到出处的真事，写明来源
+    validations:
+      required: true
+  - type: textarea
+    id: limit
+    attributes:
+      label: 它什么时候不成立
+      description: 至少写一条失效条件
+    validations:
+      required: true

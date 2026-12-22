@@ -1,0 +1,33 @@
+name: 失效案例
+description: 这一条判据在我这里不成立，或者红线没覆盖到
+title: "[失效案例] "
+labels: ["失效案例"]
+body:
+  - type: input
+    id: which
+    attributes:
+      label: 哪一篇
+      placeholder: 例：B 线 1-01 分配器
+    validations:
+      required: true
+  - type: textarea
+    id: case
+    attributes:
+      label: 你当时的情况
+      description: 不用写真实姓名、单位；把处境写清就行。数据请写出来源，没有就写“无数据”
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么不成立
+      description: 是条件变了，还是这条判断本来就没覆盖到
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: 你希望红线怎么改
+      description: 可不填；想到就说
+    validations:
+      required: false
