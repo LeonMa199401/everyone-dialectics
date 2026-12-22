@@ -231,14 +231,25 @@ def main():
         out["ok"] = True
         print(json.dumps(out, ensure_ascii=False)); return
 
-    # push GitHub
-    rc, msg = run(["git", "push", "origin", "main"], timeout=180)
+    # push GitHub（本机到 github 的 git 时通时断：重试 3 次）
+    import time
+    rc, msg = 1, ""
+    for i in range(3):
+        rc, msg = run(["git", "push", "origin", "main"], timeout=180)
+        if rc == 0:
+            break
+        time.sleep(4)
     out["github"] = "pushed" if rc == 0 else ("failed: " + msg.strip()[:200])
-    # push Gitee
+    # push Gitee（重试 2 次）
     try:
         tok = TOKEN_FILE.read_text(encoding="utf-8").strip()
         url = f"https://{GITEE_USER}:{tok}@gitee.com/leonma19940126/everyone-dialectics.git"
-        rc, msg = run(["git", "push", url, "main:main"], timeout=180)
+        rc, msg = 1, ""
+        for i in range(2):
+            rc, msg = run(["git", "push", url, "main:main"], timeout=180)
+            if rc == 0:
+                break
+            time.sleep(3)
         gmsg = msg.replace(tok, "***") if tok else msg
         out["gitee"] = "pushed" if rc == 0 else ("failed: " + gmsg.strip()[:200])
     except Exception as e:
