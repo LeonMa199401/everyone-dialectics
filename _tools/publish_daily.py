@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""《人人都能懂的唯物辩证法》每日一篇 · 发布脚本
+"""《（人民要斗争）人人都能懂的唯物辩证法》每日一篇 · 发布脚本
 
 用法:
     python _tools/publish_daily.py --file "B-一个模型/卷一-钱袋/1-02-xxx.md"
