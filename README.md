@@ -39,6 +39,34 @@
 | **A** | **拆解马恩列毛经典** | 马恩列毛的原话一句一句拆开，拆成你能用的 | 规划中 |
 | **C** | **一个词** | 一个社科概念，说清一种你正在过的处境 | 规划中 |
 
+### 寄语
+
+伟大的中国人民，伟大的世界人民，你们对着侵略者英勇地搏斗，你们砍下国王与独裁者的头颅，你们向人世间一切的不公与黑暗宣战！我将此书赠予你们，赠予伟大的人民，愿你们无时无刻无处地为了自己生而为人的独立，自由，为了自己的全部利益，英勇地战斗，革命与自我革命，直到打破自己身上的全部镣铐，收获解放与新生！
+
+**English**
+
+Great Chinese people, great peoples of the world, you have fought heroically against the invaders, you have struck off the heads of kings and dictators, you have declared war on all injustice and darkness in this world! I dedicate this book to you, to the great people: may you at all times and in all places fight heroically, make revolution and carry out self-revolution for the sake of the independence and freedom that are yours as human beings, and for the sake of all your interests, until you break every last shackle that binds you and win liberation and new life!
+
+**Français**
+
+Grand peuple chinois, grands peuples du monde, vous avez combattu héroïquement les envahisseurs, vous avez tranché la tête des rois et des dictateurs, vous avez déclaré la guerre à toutes les injustices et à toutes les ténèbres de ce monde ! Je vous offre ce livre, au grand peuple : puissiez-vous, en tout temps et en tout lieu, lutter héroïquement, faire la révolution et faire votre propre révolution, pour votre indépendance et votre liberté d'êtres humains, et pour tous vos intérêts, jusqu'à briser toutes les chaînes qui vous entravent et à conquérir la libération et une vie nouvelle !
+
+**Português**
+
+Grande povo chinês, grandes povos do mundo, vocês combateram heroicamente os invasores, cortaram a cabeça de reis e ditadores, declararam guerra a toda injustiça e escuridão do mundo! Dedico este livro a vocês, ao grande povo: que vocês, em todo tempo e em todo lugar, lutem heroicamente, façam revolução e se revolucionem, pela independência e liberdade próprias de todo ser humano, e por todos os seus interesses, até romperem todas as correntes que os prendem e alcançarem a libertação e uma nova vida!
+
+**Español**
+
+¡Gran pueblo chino, grandes pueblos del mundo! Habéis combatido heroicamente contra los invasores, habéis cortado la cabeza de reyes y dictadores, ¡habéis declarado la guerra a toda la injusticia y a toda la oscuridad del mundo! Os dedico este libro, al gran pueblo: que luchéis heroicamente, en todo tiempo y en todo lugar, por la independencia y la libertad que os corresponden como seres humanos y por todos vuestros intereses, haciendo revolución y revolucionándoos a vosotros mismos, hasta romper todas las cadenas que os oprimen y alcanzar la liberación y la vida nueva.
+
+**日本語**
+
+偉大なる中国人民、偉大なる世界の人民よ、あなたたちは侵略者と英勇に戦い、国王と独裁者の首を切り落とし、この世のあらゆる不公正と闇に宣戦布告した！私はこの書をあなたたちに、偉大なる人民に贈る。あなたたちがいついかなる場所においても、人間として生まれたからには自分の独立と自由のために、自分のすべての利益のために、英勇に戦い、革命し、自己革命を遂げ、自らの身にまとわりつくすべての鎖を打ち壊し、解放と新生を獲得するまで！
+
+**한국어**
+
+위대한 중국 인민이여, 위대한 세계 인민이여, 그대들은 침략자에게 맞서 용감히 싸웠고, 왕과 독재자의 목을 베었으며, 세상 모든 불의와 어둠에 선전포고했다! 나는 이 책을 그대들에게, 위대한 인민에게 바친다. 그대들이 어느 때 어느 곳에서나, 인간으로 태어난 자의 독립과 자유를 위해, 자신의 모든 이익을 위해 용감히 싸우고 혁명하며 자기혁명하여, 자신을 옥죄는 모든 사슬을 끊어내고 해방과 신생을 누릴 때까지!
+
 ---
 
 ## 从哪读起
